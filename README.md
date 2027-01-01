@@ -82,3 +82,5 @@ Optional signing environment variables for local packaging:
 
 - `SIGNING_IDENTITY` for app bundle `codesign`
 - `PKG_SIGNING_IDENTITY` for installer package signing
+
+<!-- Temporary PR for hosted QA verification. -->
